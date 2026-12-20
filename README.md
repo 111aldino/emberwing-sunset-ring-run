@@ -13,6 +13,7 @@ landing to finish the sortie.
 - Deadline: 20 December 2026, 19:00 WIB (12:00 UTC)
 - This is the v2 re-entry of account @aldino, replacing the weaker first
   entry under the standing worst-entry re-entry order.
+- Submission ID: `01a29101-78c2-7321-bd21-d4808e5040c0` (stage: checked)
 
 ## The game
 
